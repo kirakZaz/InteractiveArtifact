@@ -47,3 +47,4 @@ npm run typecheck
 - Developer quotes are anonymised and sourced from published academic and journalistic work
 - Full citations are provided within the artefact's final screen
 - Built as an academic assessment piece, not affiliated with any game studio
+# InteractiveArtifact
